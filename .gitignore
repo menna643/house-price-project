@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+
+# Environment
+.env
+*.log
+
+# Raw dataset (too large to commit)
+house_prices.csv
+data/
+
+backend/house_price.pkl
